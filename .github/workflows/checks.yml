@@ -1,8 +1,8 @@
+# 2026-12-18 经 Ming 同意：线上不再自动跑检查/测试，改为仅手动触发（workflow_dispatch）；测试在本地跑。
 name: Release checks
 on:
-  push:
-  pull_request:
   workflow_dispatch:
+
 permissions:
   contents: read
 jobs:
